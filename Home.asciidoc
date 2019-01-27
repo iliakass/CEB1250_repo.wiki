@@ -1,0 +1,47 @@
+Welcome to the CEB1250_repo wiki!
+#Enter odd or even number
+number_s = input("Please enter an integer greater than 0 :")
+number_s1 = (number_s/2.0)
+number_s2 = (number_s/2)
+
+if (number_s1 - 0.5 == number_s2):
+    result_s = "odd"
+else:
+    result_s = "even"
+
+print("This number is " + str(result_s))
+
+
+#Exercise number 2 (to be continued)
+
+
+#Exercise number 3 (to be continued)
+#numberlist_s = input("Please enter an integer greater than 0 :")
+
+
+#Verify if string is a palindrom string
+sample_s = str(input("Please input sample string :"))
+
+
+#Number of vowels per string (to be continued)
+# sample_s = input("Please input sample string :")
+# sample_s = str(sample_s)
+# length_s = len(sample_s)
+# vowels = ['a','A','e','E','i','I','o','O','u','U']
+# vowel_count = 0
+# 
+# for x in range(1,length_s):
+#     
+#     vowel_count += 1 
+# 
+# 
+# print("There are " + str(vowel_count)+" vowels")
+
+
+
+#Farenheit to celcius
+temp_F = input("Please input temperature in Farenheit :")
+temp_F = float(temp_F)
+temp_C = ((temp_F-32)*(5/9.0))
+temp_C = round(temp_C,2)
+print(str(temp_C) + " degrees C, for "+str(temp_F)+" degrees F")
